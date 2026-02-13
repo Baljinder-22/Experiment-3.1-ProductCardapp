@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/product-card-react/static/css/main.f39df13a.css",
+    "main.js": "/product-card-react/static/js/main.312e5d3b.js",
+    "static/js/453.53d06508.chunk.js": "/product-card-react/static/js/453.53d06508.chunk.js",
+    "index.html": "/product-card-react/index.html",
+    "main.f39df13a.css.map": "/product-card-react/static/css/main.f39df13a.css.map",
+    "main.312e5d3b.js.map": "/product-card-react/static/js/main.312e5d3b.js.map",
+    "453.53d06508.chunk.js.map": "/product-card-react/static/js/453.53d06508.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f39df13a.css",
+    "static/js/main.312e5d3b.js"
+  ]
+}
